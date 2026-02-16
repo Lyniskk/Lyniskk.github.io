@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TIME ATTACK</title>
+<link rel="stylesheet" href="cssfile.css">
+</head>
+<body>
+
+<div id="menu" class="screen menuScreen">
+  <h1 class="title">TIME ATTACK</h1>
+  <button id="playBtn" class="menuBtn">Play</button>
+  <button id="creditsBtn" class="menuBtn">Tips & Tricks</button>
+</div>
+
+<div id="credits" class="screen hidden">
+  <h2>Tips & Tricks</h2>
+  <p>spongebob patrick sandy mr krabs</p>
+  <button id="backBtn">Back</button>
+</div>
+
+<div id="gameOver" class="screen hidden">
+  <h2>Game Over</h2>
+  <p id="finalScore"></p>
+  <button id="restartBtn">Main Menu</button>
+</div>
+
+<div id="ui" class="hidden">
+  <div class="healthContainer">
+    <div id="healthBar"></div>
+  </div>
+  <div>Score: <span id="score">0</span></div>
+  <div>Dash: <span id="dashStatus">Ready</span></div>
+</div>
+
+<canvas id="game"></canvas>
+
+<script src="javafile.js"></script>
+</body>
+</html>
